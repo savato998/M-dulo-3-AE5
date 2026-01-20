@@ -1,0 +1,10 @@
+.card{
+    align-items:center;
+    &__img{
+        max-height: 150px;
+        max-width: 150px;
+    }
+    &__btn{
+        align-self: center;
+    }
+}

@@ -1,0 +1,81 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+a {
+  text-decoration: none;
+  color: black;
+}
+
+@media (min-width: 576px) {
+  .contenido {
+    width: 100%;
+  }
+}
+@media (max-width: 576px) {
+  .contenido {
+    max-width: 476px;
+  }
+}
+
+.contacto {
+  margin-bottom: 80px;
+}
+
+.nav {
+  height: 100vh;
+  padding-bottom: 66%;
+}
+@media screen and (min-width: 576px) {
+  .nav {
+    width: 100px;
+  }
+}
+@media screen and (max-width: 576px) {
+  .nav {
+    width: 66px;
+  }
+}
+.nav--fondo {
+  background-color: rgb(68, 41, 28);
+}
+
+.nav__item {
+  color: aliceblue;
+}
+
+.nav__link--aliceblue {
+  color: aliceblue;
+}
+
+.header {
+  height: 200px;
+}
+.header--bg {
+  background-image: url("https//:placehod/400x600/png");
+  background-position: center;
+}
+.header__title--resaltado {
+  text-shadow: 2px 2px 4px #000000;
+  font-size: 3rem;
+  color: #b36640;
+}
+.header__subtitle--resaltado {
+  text-shadow: 2px 2px 4px #000000;
+  color: #b36640;
+  font-size: 1.5rem;
+  font-weight: 800;
+}
+
+.card {
+  align-items: center;
+}
+.card__img {
+  max-height: 150px;
+  max-width: 150px;
+}
+.card__btn {
+  align-self: center;
+}/*# sourceMappingURL=main.css.map */

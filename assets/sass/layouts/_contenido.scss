@@ -1,0 +1,10 @@
+.contenido{
+    @media (min-width:576px) {
+        width:100%;
+        
+    }
+    @media (max-width:576px) {
+        max-width:476px;
+        
+    }
+}

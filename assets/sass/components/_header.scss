@@ -1,0 +1,23 @@
+.header{
+    height: 200px;
+    &--bg{
+        background-image: url("https//:placehod/400x600/png");
+        background-position: center;
+    }
+
+    &__title{
+        &--resaltado{
+            text-shadow: 2px 2px 4px #000000;
+            font-size: 3rem;
+            color: #b36640;
+        }
+    }
+    &__subtitle{
+        &--resaltado{
+            text-shadow: 2px 2px 4px #000000;
+            color: #b36640;
+            font-size: 1.5rem;
+            font-weight: 800;
+        }
+    }
+}
